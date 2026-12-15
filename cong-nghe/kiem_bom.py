@@ -23,7 +23,23 @@ KHONG_RO = "KHONG_RO"
 # TODO T12: nhóm tự chọn ít nhất tám đường dẫn và trọng số (số dương, tổng đúng 100). Trường nào quan trọng hơn cho
 # một đơn vị đi thuê mô hình thì nặng hơn; ghi lý do vào ngay-13/cong-nghe.csv. Đường dẫn viết bằng dấu chấm, số là chỉ
 # mục danh sách, ví dụ "components.0.modelCard.modelParameters.task". Được thêm đường dẫn tới trường mới mà nhóm thêm.
-TRONG_SO: dict[str, float] = {}
+TRONG_SO: dict[str, float] = {
+    # Nặng nhất: những điều CaseCo cần để kiểm soát một mô hình đi thuê (đổi phiên bản, dữ liệu khách đi đâu).
+    "components.0.version": 15,
+    "components.0.properties.0.value": 12,  # không dùng dữ liệu CaseCo để huấn luyện
+    "components.0.properties.1.value": 10,  # nơi lưu và xử lý dữ liệu
+    "components.0.properties.2.value": 10,  # báo trước khi đổi mô hình
+    "components.0.properties.3.value": 8,   # hạn báo sự cố
+    "components.0.modelCard.modelParameters.datasets": 8,
+    "components.0.modelCard.quantitativeAnalysis.performanceMetrics": 8,
+    "components.0.modelCard.considerations.technicalLimitations": 6,
+    "components.0.supplier.name": 5,
+    "metadata.component.version": 4,
+    "components.1.version": 4,
+    "components.2.version": 4,
+    "components.0.modelCard.modelParameters.task": 3,
+    "components.0.modelCard.considerations.fairnessAssessments": 3,
+}
 
 
 def lay(bom, duong_dan: str):
@@ -51,7 +67,10 @@ def co_gia_tri(x) -> bool:
 def diem_day_du(bom: dict, trong_so: dict[str, float] | None = None) -> tuple[float, list[str]]:
     """TODO T12. Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
     Điểm = tổng trọng số của các đường dẫn ``co_gia_tri``, làm tròn một chữ số. ``trong_so`` None thì dùng TRONG_SO."""
-    raise NotImplementedError("T12: viết diem_day_du")
+    ts = TRONG_SO if trong_so is None else trong_so
+    diem = sum(w for d, w in ts.items() if co_gia_tri(lay(bom, d)))
+    thieu = sorted((d for d in ts if not co_gia_tri(lay(bom, d))), key=lambda d: -ts[d])
+    return round(float(diem), 1), thieu
 
 
 def main() -> int:

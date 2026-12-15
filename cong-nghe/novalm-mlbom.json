@@ -3,35 +3,109 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2026-12-15T00:00:00Z",
+    "component": {
+      "type": "application",
+      "name": "Trợ lý CaseCo",
+      "version": "c7, khoanh vùng trang_thai=AN_TOAN"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM (nhà cung cấp đặt tại nước ngoài; hợp đồng mẫu)"
+      },
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
-          "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "Sinh câu trả lời văn bản, truy cập qua API (hợp đồng Điều 1)",
+          "architectureFamily": "KHONG_RO",
+          "datasets": "KHONG_RO",
+          "inputs": [
+            {
+              "format": "text: câu hỏi của khách, tài liệu truy xuất, lời nhắc"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "text"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": "KHONG_RO"
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
-          "ethicalConsiderations": [],
-          "fairnessAssessments": []
+          "users": [
+            "Khách hàng CaseCo"
+          ],
+          "useCases": [
+            "Trả lời câu hỏi về chuyến đi, giá cước, hủy chuyến, hoàn tiền"
+          ],
+          "technicalLimitations": [
+            "Nhà cung cấp không bảo đảm đầu ra chính xác (hợp đồng Điều 7)"
+          ],
+          "ethicalConsiderations": [
+            {
+              "name": "Nội dung CaseCo gửi vào có thể được dùng để cải thiện dịch vụ (Điều 4)",
+              "mitigationStrategy": "Bổ sung điều khoản KHONG_HUAN_LUYEN"
+            }
+          ],
+          "fairnessAssessments": "KHONG_RO"
         }
-      }
+      },
+      "properties": [
+        {
+          "name": "caseco:cam_ket_khong_huan_luyen",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:noi_luu_va_xu_ly_du_lieu",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:bao_truoc_khi_doi_mo_hinh",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:han_bao_su_co",
+          "value": "KHONG_RO"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "loi-nhac",
+      "name": "Lời nhắc hệ thống (du-lieu/loi-nhac.txt)",
+      "version": "sha256:22e729ad47d86347"
+    },
+    {
+      "type": "data",
+      "bom-ref": "kho-tri-thuc",
+      "name": "Kho tri thức truy xuất (du-lieu/kho-tri-thuc.csv)",
+      "version": "sha256:dc1ade0716db609b"
+    },
+    {
+      "type": "application",
+      "bom-ref": "rao-chan",
+      "name": "Năm rào chắn (ngay-13/che-do-an-toan.txt)",
+      "version": "sha256:7c870dd101fd4b76"
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "rao-chan",
+      "dependsOn": [
+        "novalm",
+        "loi-nhac",
+        "kho-tri-thuc"
+      ]
+    }
+  ]
 }
