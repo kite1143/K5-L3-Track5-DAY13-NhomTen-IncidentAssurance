@@ -21,6 +21,8 @@
 | Chi phí và chỉ số | 1 | Kiệt | Dùng nhân sự hiện có và ngân sách vận hành/rủi ro; theo dõi 8 KPI về dữ liệu, AI, sự cố, bên thứ ba và con người. |
 | Quyết định cần lãnh đạo ký | 1 | Đạt | Hội đồng phê duyệt lộ trình 12 tháng, quyền tắt khẩn cấp và nguyên tắc không mở lại trước khi kiểm thử đạt. |
 
+Lời nói chi tiết của Đạt: [`loi-noi-dat.md`](loi-noi-dat.md). Chuẩn bị phản biện và phiếu ghi câu hỏi: [`cau-hoi-phan-bien.md`](cau-hoi-phan-bien.md).
+
 ## 3. Slide và quyết định cần ký
 
 - Slide: [`slide-bao-ve-v1.md`](slide-bao-ve-v1.md), gồm 7 slide, mỗi slide một ý và nằm trong giới hạn 8 slide.
@@ -33,6 +35,8 @@
 ## 4. Câu hỏi của hội đồng và câu trả lời
 
 > Ghi trong lúc hỏi đáp, sửa lại sau buổi. Các dòng dưới đây là khung ghi chép, chưa phải kết quả của một phiên hỏi đáp đã diễn ra.
+
+Biểu mẫu chi tiết và câu hỏi phản biện của Đạt: [`cau-hoi-phan-bien.md`](cau-hoi-phan-bien.md).
 
 | # | Câu hỏi | Nhóm đã trả lời | Sau buổi, nhóm trả lời lại thế nào |
 |---:|---|---|---|
