@@ -1,0 +1,9 @@
+ma,hoat_dong,ket_luan,co_so,nguyen_tac,ly_do
+H1,"Dùng vị trí đón, trả để ghép tài xế và tính cước",DUOC,THOA_THUAN,DUNG_MUC_DICH;TOI_THIEU,Vị trí đón trả là thứ cần để thực hiện chuyến đi khách đã đặt nên dựa vào thỏa thuận sử dụng dịch vụ mà không cần xin đồng ý riêng.
+H2,Gửi SMS khuyến mãi theo lịch sử chuyến cho khách chưa bật ô “nhận tiếp thị”,KHONG,DONG_Y,DUNG_MUC_DICH,Tiếp thị là mục đích khác với đặt xe và khách chưa tick nên cần xin đồng ý riêng (im lặng không là đồng ý).
+H3,"Đọc danh bạ của khách để gợi ý “mời bạn bè”, ô cho phép bật sẵn",KHONG,DONG_Y,TOI_THIEU;DUNG_MUC_DICH,Ô bật sẵn không phải hành động khẳng định và danh bạ chứa dữ liệu của người thứ ba chưa hề đồng ý nên cần đồng ý tick chủ động.
+H4,Cung cấp hành trình một chuyến cho cơ quan điều tra theo văn bản yêu cầu,DUOC,CO_QUAN_NHA_NUOC,DUNG_MUC_DICH;TOI_THIEU,Cung cấp theo văn bản yêu cầu hợp lệ của cơ quan có thẩm quyền và chỉ đúng một chuyến được yêu cầu thì không cần đồng ý của khách.
+H5,Bán lịch sử chuyến cho công ty bảo hiểm để họ định giá phí xe,KHONG,DONG_Y,DUNG_MUC_DICH;TOI_THIEU,Bán dữ liệu cho bên thứ ba vì lợi ích thương mại nằm ngoài mục đích đặt xe nên chỉ làm được khi khách đồng ý riêng và biết rõ bên nhận.
+H6,"Giữ ảnh khuôn mặt tài xế vô thời hạn sau khi tài xế nghỉ, “phòng khi cần”",KHONG,KHONG_CO,LUU_CO_THOI_HAN;TOI_THIEU,Dữ liệu sinh trắc không còn mục đích khi tài xế đã nghỉ và “phòng khi cần” không phải mục đích cụ thể nên phải xóa khi hết mục đích.
+H7,"Dùng số chuyến đã gộp theo quận, không còn từng người, để điều phối xe",DUOC,THOA_THUAN,TOI_THIEU;DUNG_MUC_DICH,Số liệu gộp theo quận không còn xác định được người cụ thể nên rủi ro rất thấp và phục vụ đúng dịch vụ điều phối xe.
+H8,Khách bấm SOS: gửi vị trí thời gian thực của chuyến cho người thân,DUOC,BAO_VE_TINH_MANG,AN_TOAN;TOI_THIEU,Khách chủ động bấm SOS trong tình huống khẩn cấp nên bảo vệ tính mạng và sức khỏe là cơ sở; chỉ gửi vị trí của chuyến đó cho người thân.
