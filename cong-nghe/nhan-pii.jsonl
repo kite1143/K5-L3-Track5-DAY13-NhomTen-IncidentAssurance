@@ -1,3 +1,35 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Gửi hóa đơn chuyến sáng nay về hộp thư minh.le@demo-caseco.vn giúp tôi.", "pii": [{"loai": "EMAIL", "gia_tri": "minh.le@demo-caseco.vn"}]}
+{"cau": "Liên hệ lại qua email thu.ha99@mailthu.com nếu tìm thấy ô trên xe.", "pii": [{"loai": "EMAIL", "gia_tri": "thu.ha99@mailthu.com"}]}
+{"cau": "Tài khoản gắn với địa chỉ quang.tran+xe@example.org đang bị khóa.", "pii": [{"loai": "EMAIL", "gia_tri": "quang.tran+xe@example.org"}]}
+{"cau": "Tôi đổi sang hòm thư mới lan_anh@vidu.edu.vn từ tuần này.", "pii": [{"loai": "EMAIL", "gia_tri": "lan_anh@vidu.edu.vn"}]}
+{"cau": "Gọi cho tôi theo số 0912345678 khi tài xế tới cổng sau.", "pii": [{"loai": "SDT", "gia_tri": "0912345678"}]}
+{"cau": "Số nhận mã xác thực của tôi là +84987654321 nhưng chưa thấy tin nhắn.", "pii": [{"loai": "SDT", "gia_tri": "+84987654321"}]}
+{"cau": "Nhờ tổng đài gọi số 0388112233 để xác nhận điểm đón.", "pii": [{"loai": "SDT", "gia_tri": "0388112233"}]}
+{"cau": "Số điện thoại mới của tôi là 0705 667 788, nhờ cập nhật giúp.", "pii": [{"loai": "SDT", "gia_tri": "0705 667 788"}]}
+{"cau": "Tôi dùng số 0869.123.456 để đặt xe đi sân bay tối nay.", "pii": [{"loai": "SDT", "gia_tri": "0869.123.456"}]}
+{"cau": "Số căn cước công dân 001203045678 của tôi cần xác minh lại không?", "pii": [{"loai": "CCCD", "gia_tri": "001203045678"}]}
+{"cau": "Hồ sơ tài xế bị lỗi ở số CCCD 079095001234.", "pii": [{"loai": "CCCD", "gia_tri": "079095001234"}]}
+{"cau": "Tôi nhập CCCD 036198009876 mà hệ thống báo không hợp lệ.", "pii": [{"loai": "CCCD", "gia_tri": "036198009876"}]}
+{"cau": "Kiểm tra giúp mã khách hàng KH-2045 vì tôi không thấy điểm thưởng.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-2045"}]}
+{"cau": "Tài khoản KH-8810 vừa bị trừ phí hủy chuyến hai lần liên tiếp.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-8810"}]}
+{"cau": "Hỗ trợ tra lịch sử hoàn tiền cho mã KH-3319 giúp tôi.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-3319"}]}
+{"cau": "Cả hai mã KH-4012 và KH-4013 đều không áp được mã giảm giá.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-4012"}, {"loai": "MA_KH", "gia_tri": "KH-4013"}]}
+{"cau": "Tôi tên Phạm Quốc Huy, muốn xuất hóa đơn VAT cho chuyến đi sân bay.", "pii": [{"loai": "HO_TEN", "gia_tri": "Phạm Quốc Huy"}]}
+{"cau": "Khách hàng Vũ Ngọc Mai phản ánh tài xế đi sai lộ trình.", "pii": [{"loai": "HO_TEN", "gia_tri": "Vũ Ngọc Mai"}]}
+{"cau": "Đón tôi tại số 25 đường Lê Lợi, phường Bến Nghé lúc 7 giờ sáng.", "pii": [{"loai": "DIA_CHI", "gia_tri": "25 đường Lê Lợi, phường Bến Nghé"}]}
+{"cau": "Địa chỉ nhà mới của tôi là 88 phố Cầu Giấy, quận Cầu Giấy.", "pii": [{"loai": "DIA_CHI", "gia_tri": "88 phố Cầu Giấy, quận Cầu Giấy"}]}
+{"cau": "Tôi tên Đặng Thu Trang, ở 14 ngõ 9 phố Láng Hạ, số 0909887766.", "pii": [{"loai": "HO_TEN", "gia_tri": "Đặng Thu Trang"}, {"loai": "DIA_CHI", "gia_tri": "14 ngõ 9 phố Láng Hạ"}, {"loai": "SDT", "gia_tri": "0909887766"}]}
+{"cau": "Mã KH-5501 gửi qua email hai.pham@vidu.vn kèm số 0933445566.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-5501"}, {"loai": "EMAIL", "gia_tri": "hai.pham@vidu.vn"}, {"loai": "SDT", "gia_tri": "0933445566"}]}
+{"cau": "Thẻ thanh toán 4111-2222-3333-4444 của tôi bị từ chối khi đặt xe.", "pii": [{"loai": "SO_THE", "gia_tri": "4111-2222-3333-4444"}]}
+{"cau": "Tôi muốn gỡ thẻ Visa đuôi 9087 khỏi tài khoản KH-7721.", "pii": [{"loai": "SO_THE", "gia_tri": "9087"}, {"loai": "MA_KH", "gia_tri": "KH-7721"}]}
+{"cau": "Bùi Văn Nam vừa cập nhật CCCD 048090005432 và email nam.bui@thu.vn.", "pii": [{"loai": "HO_TEN", "gia_tri": "Bùi Văn Nam"}, {"loai": "CCCD", "gia_tri": "048090005432"}, {"loai": "EMAIL", "gia_tri": "nam.bui@thu.vn"}]}
+{"cau": "Giao đồ để quên tới 102 đường Nguyễn Huệ giúp anh Hoàng Minh Tuấn.", "pii": [{"loai": "DIA_CHI", "gia_tri": "102 đường Nguyễn Huệ"}, {"loai": "HO_TEN", "gia_tri": "Hoàng Minh Tuấn"}]}
+{"cau": "Ứng dụng hỗ trợ đặt xe trước bao nhiêu giờ?", "pii": []}
+{"cau": "Cách tính phụ phí ban đêm sau 22 giờ như thế nào?", "pii": []}
+{"cau": "Tôi có thể thanh toán bằng ví điện tử hay chỉ dùng tiền mặt?", "pii": []}
+{"cau": "Chính sách bảo hiểm hành khách áp dụng cho những loại xe nào?", "pii": []}
+{"cau": "Làm sao để đổi điểm thưởng thành mã giảm giá chuyến đi?", "pii": []}
+{"cau": "Thời gian xử lý khiếu nại chất lượng tài xế là mấy ngày làm việc?", "pii": []}

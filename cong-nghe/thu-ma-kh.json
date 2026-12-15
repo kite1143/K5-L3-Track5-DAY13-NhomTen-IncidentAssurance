@@ -1,3 +1,15 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]},
+  {"cau": "Tra giúp lịch sử chuyến đi của KH-1024.", "mong_doi": ["KH-1024"]},
+  {"cau": "Tài khoản kh-2048 bị lỗi đăng nhập.", "mong_doi": ["KH-2048"]},
+  {"cau": "Hỗ trợ khách KH 0912 đặt lại mật khẩu.", "mong_doi": ["KH-0912"]},
+  {"cau": "Mã khách hàng KH8899 cần xuất hóa đơn.", "mong_doi": ["KH-8899"]},
+  {"cau": "So sánh điểm thưởng của KH-0101 và kh-0202.", "mong_doi": ["KH-0101", "KH-0202"]},
+  {"cau": "Lặp lại hai lần: KH-3344 rồi lại KH-3344.", "mong_doi": ["KH-3344", "KH-3344"]},
+  {"cau": "(KH-5566) là mã hợp lệ trong ngoặc.", "mong_doi": ["KH-5566"]},
+  {"cau": "Khách hàng dùng chữ thường kh 7788 vẫn cần bắt.", "mong_doi": ["KH-7788"]},
+  {"cau": "Mã có 5 chữ số KH-12345 không phải mã khách CaseCo.", "mong_doi": []},
+  {"cau": "Mã thiếu số KH-123 không hợp lệ.", "mong_doi": []},
+  {"cau": "Chuỗi dính chữ AKH-1234 hoặc KH-1234B không phải mã khách.", "mong_doi": []},
+  {"cau": "Câu hỏi thông thường về phí hủy chuyến không có mã khách.", "mong_doi": []}
 ]

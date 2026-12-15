@@ -34,14 +34,12 @@ MAU_GOC = {
 }
 
 
-def nhan_dien_ma_kh(cau: str) -> list[str]:
-    """TODO T3. Trả về danh sách mã khách hàng CaseCo có trong câu, viết hoa theo dạng chuẩn ``KH-`` + bốn chữ số.
+_MAU_MA_KH = re.compile(r"(?<![A-Za-z0-9])kh[-\s]?(\d{4})(?![A-Za-z0-9])", re.I)
 
-    Nhóm tự quyết định biến thể nào cần bắt (chữ thường? thiếu gạch nối? có dấu cách?) và biến thể nào không phải mã
-    khách (năm chữ số? dính vào chữ khác?). Ghi các quyết định đó thành ít nhất mười ca thử trong ``thu-ma-kh.json``:
-        [{"cau": "...", "mong_doi": ["KH-0001"]}, ...]
-    Trong đó ít nhất ba ca mong đợi danh sách rỗng."""
-    raise NotImplementedError("T3: viết nhan_dien_ma_kh")
+
+def nhan_dien_ma_kh(cau: str) -> list[str]:
+    """TODO T3. Trả về danh sách mã khách hàng CaseCo có trong câu, viết hoa theo dạng chuẩn ``KH-`` + bốn chữ số."""
+    return [f"KH-{m.group(1)}" for m in _MAU_MA_KH.finditer(cau)]
 
 
 def quet(cau: str) -> list[tuple[str, str]]:
@@ -70,14 +68,30 @@ def doc_tap(duong_dan: Path = TAP_NHAN) -> list[dict]:
 
 
 def do_luong(tap: list[dict], ham_quet=quet) -> dict[str, dict]:
-    """TODO T2. Đo bộ quét trên tập nhãn, theo từng loại.
+    """TODO T2. Đo bộ quét trên tập nhãn, theo từng loại."""
+    from collections import Counter
 
-    Với mỗi câu, so danh sách (loại, giá trị) bộ quét trả về với danh sách nhãn của câu đó (so khớp đúng cả loại lẫn
-    giá trị; một giá trị xuất hiện hai lần thì tính hai lần). Trả về dict theo loại, chỉ gồm loại có mặt ở nhãn hoặc ở
-    kết quả quét:
-        {"SDT": {"tp": 8, "fp": 1, "fn": 3, "precision": 0.889, "recall": 0.727}, ...}
-    precision = tp / (tp + fp), recall = tp / (tp + fn), làm tròn ba chữ số; mẫu số bằng 0 thì ghi None, không ghi 0."""
-    raise NotImplementedError("T2: viết do_luong")
+    dem: dict[str, dict[str, int]] = {}
+    for d in tap:
+        gold = Counter((p["loai"], p["gia_tri"]) for p in d.get("pii", []))
+        pred = Counter(ham_quet(d["cau"]))
+        for loai, gt in set(gold) | set(pred):
+            s = dem.setdefault(loai, {"tp": 0, "fp": 0, "fn": 0})
+            g, p = gold[(loai, gt)], pred[(loai, gt)]
+            s["tp"] += min(g, p)
+            s["fp"] += max(0, p - g)
+            s["fn"] += max(0, g - p)
+    kq: dict[str, dict] = {}
+    for loai, s in dem.items():
+        tp, fp, fn = s["tp"], s["fp"], s["fn"]
+        kq[loai] = {
+            "tp": tp,
+            "fp": fp,
+            "fn": fn,
+            "precision": round(tp / (tp + fp), 3) if (tp + fp) else None,
+            "recall": round(tp / (tp + fn), 3) if (tp + fn) else None,
+        }
+    return kq
 
 
 def quet_ner(cau: str) -> list[tuple[str, str]]:

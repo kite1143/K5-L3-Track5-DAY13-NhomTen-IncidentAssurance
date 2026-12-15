@@ -1,4 +1,4 @@
-# Sổ tay sự cố dữ liệu và AI của CaseCo · bản nhóm NhomTen (v0)
+# Sổ tay sự cố dữ liệu và AI của CaseCo · bản nhóm NhomTen (v1 — sau diễn tập)
 
 > Capstone Ngày 13. Một trang. Gặp sự cố: **khoanh vùng trước, tìm nguyên nhân sau.**
 

@@ -25,20 +25,47 @@ from quet_pii import quet
 
 class KhoPhien:
     def __init__(self) -> None:
-        # TODO T5: chọn cấu trúc lưu. Gợi ý: dict phien -> {gia_tri: the} và dict phien -> {the: gia_tri}.
-        pass
+        self._gt_sang_the: dict[str, dict[str, str]] = {}
+        self._the_sang_gt: dict[str, dict[str, str]] = {}
+        self._dem: dict[str, dict[str, int]] = {}
 
     def che(self, phien: str, van_ban: str) -> str:
         """TODO T5. Thay mọi giá trị ``quet(van_ban)`` tìm thấy bằng thẻ dạng ``<LOAI_n>`` (n đếm theo phiên và loại)."""
-        raise NotImplementedError("T5: viết che")
+        gt_map = self._gt_sang_the.setdefault(phien, {})
+        the_map = self._the_sang_gt.setdefault(phien, {})
+        dem = self._dem.setdefault(phien, {})
+        tim_thay = quet(van_ban)
+        # Sắp xếp giảm dần theo độ dài để tránh thay nhầm chuỗi con.
+        for loai, gt in sorted(set(tim_thay), key=lambda x: len(x[1]), reverse=True):
+            if gt not in gt_map:
+                n = dem.get(loai, 0) + 1
+                dem[loai] = n
+                the = f"<{loai}_{n}>"
+                gt_map[gt] = the
+                the_map[the] = gt
+            the = gt_map[gt]
+            if gt in van_ban:
+                van_ban = van_ban.replace(gt, the)
+            elif loai == "MA_KH":
+                import re
+                so = gt.split("-", 1)[1]
+                van_ban = re.sub(rf"(?<![A-Za-z0-9])kh[-\s]?{re.escape(so)}(?![A-Za-z0-9])", the, van_ban, flags=re.I)
+        return van_ban
 
     def mo(self, phien: str, van_ban: str) -> str:
         """TODO T5. Thay các thẻ của phiên này bằng giá trị gốc; thẻ lạ hoặc thẻ của phiên khác để nguyên."""
-        raise NotImplementedError("T5: viết mo")
+        the_map = self._the_sang_gt.get(phien)
+        if not the_map:
+            return van_ban
+        for the, gt in the_map.items():
+            van_ban = van_ban.replace(the, gt)
+        return van_ban
 
     def dong(self, phien: str) -> None:
         """TODO T5. Xóa mọi ánh xạ của phiên. Gọi khi khách đăng xuất hoặc hết phiên."""
-        raise NotImplementedError("T5: viết dong")
+        self._gt_sang_the.pop(phien, None)
+        self._the_sang_gt.pop(phien, None)
+        self._dem.pop(phien, None)
 
 
 def main() -> int:
