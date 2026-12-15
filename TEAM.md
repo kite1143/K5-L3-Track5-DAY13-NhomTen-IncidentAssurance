@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Kiệt | | | Setup, Chu trình 3 & KPI, Lab 13 Bước 2 (khoanh vùng & log), Công nghệ bảo đảm A & B, kiểm tra `labkit` |
+| 2 | Nam | | | Gom Capstone, Sổ tay sự cố & Charter, Chu trình 1, Lab 13 Bước 1–3–4, Slide 1 sự cố, Công nghệ bảo đảm E |
+| 3 | Đạt | | | Lộ trình 12 tháng, Soát 3 chỗ không khớp & Slide bảo vệ v1, Chu trình 2, Lab 13 Bước 5, Công nghệ bảo đảm C & D |
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -19,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Chu trình 1 · Phân loại sự cố | Nam | Đạt | Kiệt |
+| Chu trình 2 · Hợp đồng nhà cung cấp | Đạt | Kiệt | Nam |
+| Chu trình 3 · Ba chỉ số (trước buổi) | Kiệt | Nam | Đạt |
+| Lab 13 | Nam | Đạt | Kiệt |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +31,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | Nam |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | Nam |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | Kiệt |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | Đạt |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | Nam |
 
 ## Vai trong bảo vệ capstone
 
@@ -42,19 +43,29 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | Nam |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | Nam |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | Kiệt |
+| Năm ưu tiên | 1 phút | Đạt |
+| Chi phí và chỉ số | 1 phút | Kiệt |
+| Quyết định cần lãnh đạo ký | 1 phút | Đạt |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | Đạt |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @Kiệt
+
+- Việc đã làm:
+- Điều học được:
+
+### @Nam
+
+- Việc đã làm:
+- Điều học được:
+
+### @Đạt
 
 - Việc đã làm:
 - Điều học được:
