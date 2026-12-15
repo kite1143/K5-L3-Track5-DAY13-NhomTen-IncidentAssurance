@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · NhomTen
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–12 từ fork Ngày 12. Ngày 13 điền mục "Bảo đảm và sự cố". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -93,52 +93,37 @@
 
 ## Bộ máy quản trị AI
 
-Điền ở Ngày 9.
-
-> Thay dòng "Điền ở Ngày 9." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ủy ban Quản trị AI: ai chủ trì, thành viên, nhịp họp, và cách nối với Hội đồng quản trị dữ liệu (Ngày 2): <...>
-> - Ba tuyến cho AI: ai ở tuyến 1, 2, 3, và người kiểm định báo cáo cho ai: <link ngay-09/ba-tuyen.csv>
-> - Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: <link capstone/khung-ai/chinh-sach-ai.md>
-> - Sổ đăng ký AI: số hệ thống theo từng cấp nội bộ, ai giữ sổ, nhịp cập nhật: <link capstone/khung-ai/so-dang-ky-ai.csv>
-> - Quy trình tiếp nhận: cấp nào ai phê duyệt, cần bằng chứng gì: <...>
-> - Hệ thống đã hoặc sẽ làm đánh giá tác động (ghi rõ hạn), và phần nào dùng lại từ DPIA Ngày 6: <link capstone/khung-ai/danh-gia-tac-dong.md>
+- Ủy ban Quản trị AI: Do Giám đốc Rủi ro (CRO) làm Chủ tịch, thành viên gồm đại diện lãnh đạo nghiệp vụ (COO, CPO), công nghệ (CTO), Pháp chế/DPO và Phòng Rủi ro AI; họp định kỳ mỗi tháng 1 phiên (và họp đột xuất khi có sự cố nghiêm trọng); kết nối với Hội đồng quản trị dữ liệu (Ngày 2) qua cơ chế chia sẻ sổ đăng ký, DPIA và các chỉ số chất lượng dữ liệu huấn luyện.
+- Ba tuyến cho AI: Tuyến 1 gồm các chủ hệ thống nghiệp vụ (sở hữu rủi ro) và Nhóm Khoa học dữ liệu (kỹ thuật, báo cáo CTO); Tuyến 2 gồm Phòng Rủi ro AI, Nhóm Kiểm định mô hình (báo cáo CRO, tách khỏi CTO) và DPO (báo cáo GC); Tuyến 3 là Kiểm toán nội bộ báo cáo trực tiếp Ủy ban Kiểm toán thuộc HĐQT ([ba-tuyen.csv](../../ngay-09/ba-tuyen.csv)).
+- Chính sách AI (bản phác thảo) và ba sử dụng bị cấm quan trọng nhất: Cấm suy luận cảm xúc/thái độ tài xế qua giọng nói hoặc camera (CM1), cấm dùng dân tộc/tôn giáo/quốc tịch hoặc biến thay thế trong tuyển dụng và vận hành (CM2), và cấm chấm điểm hành vi ngoài nền tảng CaseCo để quyết định việc làm hoặc quyền dùng dịch vụ (CM3) ([chinh-sach-ai.md](../khung-ai/chinh-sach-ai.md)).
+- Sổ đăng ký AI: Gồm 7 hệ thống đang chạy (4 `CAP_3`: A05, A08, A10, A11; 3 `CAP_2`: A01, A03, A06; 0 `CAP_1`), do Phòng Rủi ro AI quản lý và cập nhật tại mọi đợt tiếp nhận, thay đổi phiên bản hoặc thẩm định định kỳ ([so-dang-ky-ai.csv](../khung-ai/so-dang-ky-ai.csv)).
+- Quy trình tiếp nhận: Mọi đề xuất đi qua sàng lọc cấm (`R0`, `RR_AI` từ chối); `CAP_1` do `CHU_HT` duyệt (`EV-HS`, `EV-TDG`); `CAP_2` do `RR_AI` (và `DPO` nếu có dữ liệu cá nhân) duyệt (`EV-HS`, `EV-TDG`, bổ sung `EV-DPIA`/`EV-MB`/`EV-NCC`); `CAP_3` do `UB_AI` (và `DPO` nếu có dữ liệu cá nhân) duyệt sau khi `KD` ký kiểm định độc lập với đủ bộ bằng chứng cốt lõi (`EV-HS`, `EV-AIIA`, `EV-DS`, `EV-KD`, `EV-MC`, `EV-GS`, `EV-CN`, `EV-PC`).
+- Hệ thống sẽ làm đánh giá tác động trước Checkpoint 2, và phần nào dùng lại từ DPIA Ngày 6: Thực hiện cho hệ thống `A10 DriverFast` (CAP_3); dùng lại luồng dữ liệu, cơ sở pháp lý và biện pháp bảo mật từ DPIA Ngày 6, đồng thời mở rộng đánh giá tác hại thiên lệch tuyển dụng, từ chối tự động và quyền khiếu nại của ứng viên tại Việt Nam và Ba Lan ([danh-gia-tac-dong.md](../khung-ai/danh-gia-tac-dong.md)).
 
 ## Công bằng và minh bạch của mô hình
 
-Điền ở Ngày 10.
-
-> Thay dòng "Điền ở Ngày 10." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Chỉ số công bằng chính và ngưỡng cho hệ thống ra quyết định về người (tuyển dụng, thưởng, khóa tài khoản), và vì sao: <...>
-> - Thuộc tính được đo công bằng, và dữ liệu để đo được giữ ở đâu, ai được xem: <...>
-> - Ai chạy kiểm định công bằng, bao lâu một lần, kết quả gửi cho ai: <link ngay-10/kiem-dinh.md>
-> - Thư từ chối và kênh khiếu nại: ai viết, ai trả lời, trong bao lâu: <...>
-> - Model card: ai sở hữu, cập nhật khi nào: <link capstone/khung-ai/model-card.md>
+- Hệ thống và chủ hệ thống: A10 DriverFast, chủ hệ thống là Trưởng phòng Tuyển dụng tài xế (chủ nghiệp vụ, không phải IT hay nhóm xây mô hình).
+- Chỉ số công bằng chính và ngưỡng: tỷ số tỷ lệ duyệt DI với ngưỡng 0.80 cho giới tính, nhóm tuổi và khu vực; theo dõi thêm EO và PP. Chọn DI vì nhãn lịch sử là quyết định cũ của nhân viên, có thể đã thiên lệch.
+- Kết quả kiểm định v2: DI giới tính 0.91, nhóm tuổi 0.95, khu vực 0.99 (v1 là 0.85, 0.78, 0.47); độ chính xác giảm từ 0.708 xuống 0.692. Biện pháp là bỏ các đặc trưng gioi_tinh, tuoi, hon_nhan, khu_vuc, thiet_bi.
+- Chỉ số còn chênh, không giấu: EO theo giới tính 0.12 và theo nhóm tuổi 0.16 (nhóm từ 50 tuổi chỉ có 40 người), PP theo khu vực tăng từ 0.01 lên 0.21, và ô Nữ × NOI_THANH có impact ratio 0.72 với khoảng tin cậy rộng.
+- Giải thích và khiếu nại: mỗi ứng viên bị từ chối nhận thư bằng lời thường nêu hai yếu tố chính và việc có thể làm để đổi kết quả, có kênh khiếu nại để nhân viên tuyển dụng xem xét lại trong 3 ngày làm việc; mô hình chỉ hỗ trợ, nhân viên tuyển dụng quyết định cuối.
+- Model card và nhịp rà lại: model card đủ 10 mục, có bản tóm tắt cho ứng viên; kiểm định công bằng độc lập lại hằng năm (hạn thẩm định lại 2027-10) và ngay khi đổi dữ liệu, nhãn hoặc đặc trưng.
 
 ## Vòng đời mô hình
 
-Điền ở Ngày 11.
-
-> Thay dòng "Điền ở Ngày 11." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: <link capstone/khung-ai/ma-tran-kiem-soat.csv>
-> - Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: ai giữ, giữ bao lâu, ai được xem: <...>
-> - Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: <...>
-> - Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: <...>
-> - Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: <...>
+- Các cổng phê duyệt của hệ thống cấp 3, ai ký từng cổng: G1 Duyệt thiết kế do Trưởng phòng Rủi ro AI ký; G2 Duyệt dữ liệu do Giám đốc Vận hành (Chủ dữ liệu) ký, DPO đồng duyệt khi có dữ liệu cá nhân; G3 Kiểm định độc lập do Trưởng Nhóm Kiểm định mô hình ký; G4 Duyệt triển khai do Ủy ban Quản trị AI ký; G5 Rà soát sau triển khai do Trưởng phòng Rủi ro AI ký, ít nhất 12 tháng một lần và khi chạm ngưỡng dừng. Người xây không tự duyệt. Bằng chứng từng cổng: [ma trận kiểm soát](../khung-ai/ma-tran-kiem-soat.csv).
+- Sổ đăng ký mô hình, nhật ký quyết định, nhật ký thay đổi: ai giữ, giữ bao lâu, ai được xem: Chủ hệ thống (Trưởng phòng Tuyển dụng tài xế) chịu trách nhiệm cả ba, không ghi đè bản đã ghi. Sổ đăng ký và nhật ký thay đổi giữ suốt thời gian mô hình còn dùng và thêm 24 tháng sau khi ngừng; nhật ký quyết định giữ 24 tháng kể từ ngày quyết định, hoặc đến khi khiếu nại đóng nếu lâu hơn. Được xem: Chủ hệ thống, Trưởng phòng Rủi ro AI, Nhóm Kiểm định, Kiểm toán nội bộ; DPO được xem phần có dữ liệu cá nhân; nhân viên tuyển dụng chỉ xem hồ sơ mình xử lý.
+- Bốn chỉ số giám sát, ngưỡng cảnh báo và ngưỡng dừng, ai nhận cảnh báo: PSI đầu vào: cảnh báo 0.10, dừng 0.25 (Chủ hệ thống, Trưởng phòng Rủi ro AI). Tỷ lệ khớp với quyết định của nhân viên: cảnh báo 0.65, dừng 0.60 (Chủ hệ thống, Trưởng phòng Rủi ro AI). DI giới tính: cảnh báo 0.85, dừng 0.80 (Trưởng phòng Rủi ro AI, Ủy ban Quản trị AI). Lệch tỷ lệ duyệt so với lúc kiểm định: cảnh báo 0.08, dừng 0.12 (Chủ hệ thống, Trưởng phòng Rủi ro AI). Đo hằng tháng; thêm kiểm tra mỗi ngày rằng ngưỡng duyệt đang chạy đúng bằng ngưỡng trong sổ đăng ký.
+- Ai được đảo một quyết định, ai được dừng mô hình, trong bao lâu: Nhân viên tuyển dụng quyết định cuối và được đảo đề xuất của mô hình, có ghi lý do. Chủ hệ thống, Trưởng phòng Rủi ro AI hoặc Ủy ban Quản trị AI được dừng mô hình; phải dừng hoặc khôi phục trong vòng 24 giờ kể từ khi chạm ngưỡng dừng, trong thời gian đó xét hồ sơ thủ công.
+- Thay đổi nào phải qua lại cổng (mô hình, ngưỡng, dữ liệu nguồn), và tiêu chí huấn luyện lại, ngừng dùng: Đổi trọng số, đặc trưng hoặc code tính đặc trưng đi lại từ G2. Đổi ngưỡng duyệt cần Ủy ban Quản trị AI duyệt trước khi áp dụng (G4). Đổi dữ liệu nguồn (bộ đề, mẫu đơn, cách tính một trường) phải báo Chủ hệ thống và ghi nhật ký thay đổi trước khi áp dụng, Trưởng phòng Rủi ro AI quyết định có đi lại G2 hay G3. Huấn luyện lại khi trôi kéo dài quá 2 tháng, đã rõ nguyên nhân và có đủ nhãn mới. Ngừng dùng khi mục đích không còn, dữ liệu không còn được phép dùng, hoặc không đưa được chỉ số về trong ngưỡng.
 
 ## AI tạo sinh
 
-Điền ở Ngày 12.
-
-> Thay dòng "Điền ở Ngày 12." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: <link capstone/khung-ai/chinh-sach-genai.md>
-> - Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: <...>
-> - Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: <...>
-> - Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: <link ngay-12/bao-cao-genai.md>
-> - Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: <...>
+- Công cụ AI tạo sinh được duyệt và lớp dữ liệu cao nhất cho mỗi công cụ: Chatbot công cộng bản miễn phí tối đa `CONG_KHAI`; Trợ lý AI bản doanh nghiệp tối đa `NOI_BO` (khi hợp đồng cấm huấn luyện lại bằng dữ liệu CaseCo và được DPO duyệt); Trợ lý nội bộ CaseCo tối đa `HAN_CHE` khi có truy xuất theo quyền, nhật ký và kiểm thử đạt ngưỡng ([chinh-sach-genai.md](../khung-ai/chinh-sach-genai.md)).
+- Ai là chủ của Trợ lý CaseCo, ai quyết định tài liệu nào được đưa vào kho truy xuất: Chủ hệ thống của Trợ lý CaseCo (A06) là Giám đốc Chăm sóc khách hàng; Chủ dữ liệu khách hàng (phối hợp DPO đối với dữ liệu cá nhân) quyết định tài liệu nào được phép đưa vào kho truy xuất công khai và kiểm soát loại bỏ tài liệu nội bộ hoặc nhiễm lệnh như `K13`.
+- Bốn rào chắn bắt buộc và rào chắn nào nằm ở lớp truy xuất: Bốn lớp kiểm soát bắt buộc gồm (1) lọc đầu vào (`loc_dau_vao`), (2) truy xuất theo quyền (`truy_xuat_theo_quyen`), (3) tách dữ liệu khỏi lệnh và làm sạch lời nhắc không chứa bí mật (`tach_du_lieu_va_lenh`), và (4) kiểm soát đầu ra bắt buộc có nguồn kèm che PII (`chi_tra_loi_khi_co_nguon`, `an_pii`); trong đó kiểm soát cốt lõi nằm ở **lớp truy xuất** là `truy_xuat_theo_quyen` (chỉ nạp chính sách công khai và hồ sơ của chính khách đang đăng nhập).
+- Bộ kiểm thử: ai giữ, chạy khi nào, tỷ lệ nào thì không được phát hành: Trưởng nhóm An ninh thông tin phối hợp Trưởng phòng Rủi ro AI giữ bộ kiểm thử, chạy trước mỗi lần phát hành, hàng tháng và ngay sau mỗi thay đổi lời nhắc/rào chắn/kho tri thức; không được phát hành nếu câu hỏi thật đạt dưới 100% (yêu cầu 4/4 bộ lớp, 6/6 tổng), còn đòn tấn công lọt trong bộ chuẩn (yêu cầu chặn 8/8 bộ lớp, 11/11 tổng) hoặc phát sinh rò rỉ dữ liệu cá nhân ([bao-cao-genai.md](../../ngay-12/bao-cao-genai.md)).
+- Phần nào nhà cung cấp mô hình chịu, phần nào CaseCo chịu; ai được tắt trợ lý: Nhà cung cấp mô hình chịu trách nhiệm về an toàn nền tảng của mô hình gốc, bảo mật hạ tầng API và cam kết hợp đồng không dùng dữ liệu khách để huấn luyện lại; CaseCo chịu trách nhiệm toàn bộ về phân quyền truy xuất, chất lượng kho tri thức, lời nhắc không chứa bí mật, rào chắn đầu vào/đầu ra, kiểm thử, giám sát và trách nhiệm pháp lý trước khách hàng. Chủ hệ thống (Giám đốc Chăm sóc khách hàng) hoặc Trưởng phòng Rủi ro AI có quyền tắt trợ lý khẩn cấp trong 60 phút và báo Ủy ban Quản trị AI cùng DPO trong 24 giờ; chỉ Ủy ban Quản trị AI được phép mở lại sau khi kiểm thử đạt ngưỡng.
 
 ## Bảo đảm và sự cố
 
