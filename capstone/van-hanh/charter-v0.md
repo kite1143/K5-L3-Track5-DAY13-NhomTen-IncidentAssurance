@@ -121,12 +121,8 @@ Nguồn: repo Ngày 4 của Phi Hoàng Nam. Các số liệu và SLA dưới đ�
 
 ## Bảo đảm và sự cố
 
-Điền ở Ngày 13.
-
-> Thay dòng "Điền ở Ngày 13." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Ai là chỉ huy sự cố, ai được tắt một hệ thống AI, trong bao lâu: <link capstone/van-hanh/so-tay-su-co.md>
-> - Khi nào phải thông báo cho cơ quan chuyên trách và cho khách, ai gửi, hạn bao nhiêu giờ: <...>
-> - Điều khoản bắt buộc trong hợp đồng với nhà cung cấp AI, và ai rà soát trước khi ký: <...>
-> - Các chỉ số quản trị, ai đọc, bao lâu một lần: <link capstone/van-hanh/kpi.csv>
-> - Lộ trình 12 tháng: từ mức trưởng thành nào lên mức nào, ai chịu trách nhiệm: <link capstone/van-hanh/lo-trinh.csv>
+- Chỉ huy sự cố là Giám đốc Chăm sóc khách hàng; người này được tắt Trợ lý khẩn cấp, Trưởng phòng Rủi ro AI là người thay khi vắng. Quy trình, thời hạn và điều kiện mở lại: `capstone/van-hanh/so-tay-su-co.md`.
+- Khi có vi phạm dữ liệu cá nhân có thể gây tổn hại, DPO soạn và gửi thông báo cho cơ quan chuyên trách và khách bị ảnh hưởng chậm nhất 72 giờ từ lúc phát hiện, sau khi Pháp chế rà; căn cứ học tập cần được kiểm lại ở văn bản gốc trước khi dùng thật.
+- Hợp đồng AI phải có điều khoản không dùng dữ liệu CaseCo để huấn luyện lại, báo sự cố trong 24 giờ, quyền kiểm toán và xử lý/xóa dữ liệu khi chấm dứt; Trưởng phòng Pháp chế rà trước khi ký. Bằng chứng: `ngay-13/dieu-khoan-thieu.csv`.
+- Các KPI quản trị nằm ở `capstone/van-hanh/kpi.csv`; chủ KPI đọc theo tần suất trong bảng, RR_AI tổng hợp định kỳ cho Ủy ban Quản trị AI.
+- Lộ trình 12 tháng nâng mức trưởng thành từ 2 lên 3, gồm 5 ưu tiên và 6 mốc Q1–Q4; chủ, hạn và kết quả đo được nằm ở `capstone/van-hanh/lo-trinh.csv`.
