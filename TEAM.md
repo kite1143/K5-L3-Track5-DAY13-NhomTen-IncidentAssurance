@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 | ---: | --- | --- | --- | --- |
 | 1 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | Setup, Chu trình 3 \& KPI, Lab 13 Bước 2 (khoanh vùng \& log), Công nghệ bảo đảm A \& B, kiểm tra `labkit` |
-| 2 | Nam |  |  | Gom Capstone, Sổ tay sự cố \& Charter, Chu trình 1, Lab 13 Bước 1–3–4, Slide 1 sự cố, Công nghệ bảo đảm E |
+| 2 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | Gom Capstone, Sổ tay sự cố \& Charter, Chu trình 1, Lab 13 Bước 1–3–4, Slide 1 sự cố, Công nghệ bảo đảm E |
 | 3 | Đạt |  |  | Lộ trình 12 tháng, Soát 3 chỗ không khớp \& Slide bảo vệ v1, Chu trình 2, Lab 13 Bước 5, Công nghệ bảo đảm C \& D |
 
 ## Vai trong ba chu trình và Lab 13
@@ -60,10 +60,10 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm: Thiết lập môi trường và kiểm tra `check_setup.py`; xây dựng 3 KPI Chu trình 3 (`ngay-13/kpi.csv`) và 9 KPI vận hành Capstone (`capstone/van-hanh/kpi.csv`); thực hiện Bước 2 diễn tập sự cố (đếm 12 lượt/10 khách từ nhật ký, chuyển chế độ `AN_TOAN` và xác minh 0/12 còn lộ); chuẩn bị lời nói phần Framework \& Chi phí/KPI (`loi-noi-kiet.md`); hoàn thiện Bài A (quét PII + 32 câu nhãn) và Bài B (kho che theo phiên `KhoPhien`) đạt 4/4 tự chấm, cùng kiểm tra các mốc `labkit`.
 - Điều học được: Trong xử lý sự cố AI, luôn đếm phạm vi từ nhật ký và ưu tiên khoanh vùng có kiểm chứng (`AN_TOAN`) trước khi tìm nguyên nhân; rào chắn regex đầu ra (`an_pii`) dễ bỏ sót địa chỉ/họ tên nên không thể thay thế kiểm soát truy xuất theo quyền và quy trình phê duyệt thay đổi.
 
-### @Nam
+### @PhiHoangNamRaymond
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Gom capstone từ các ngày trước (`capstone/`, Charter); sổ tay sự cố v0 (`so-tay-su-co.md`); Chu trình 1 (`phan-loai-su-co.csv`); Lab 13 bước 3 và 4 (`dien-tap.md`); Slide 1 và lời nói phần Sự cố, Hiện trạng (`loi-noi-nam.md`); Bài E ML-BOM (`kiem_bom.py`, `novalm-mlbom.json`). Có dùng trợ lý AI (Claude Code) để soạn và chạy.
+- Điều học được: Che số điện thoại và số thẻ không có nghĩa là không lộ: địa chỉ nhà vẫn hiện, nên phải chặn ngay ở lớp truy xuất theo quyền. Đi thuê mô hình thì điều không biết (phiên bản, dữ liệu dùng để làm gì) phải ghi `KHONG_RO` và đưa vào hợp đồng, không được viết như đã có cam kết.
 
 ### @Đạt
 
