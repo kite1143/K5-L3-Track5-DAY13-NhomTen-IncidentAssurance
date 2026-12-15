@@ -4,11 +4,11 @@
 
 ## Slide 1 · 0:00–1:00 · Sự cố và bài học
 
-**Trợ lý CaseCo đã làm lộ dữ liệu khách hàng khác trong một phiên.**
+**Trợ lý CaseCo đưa địa chỉ nhà của khách cho người khác: 12 lượt, 10 khách, 42,5 giờ mới phát hiện.**
 
-- Điểm gãy: `truy_xuat_theo_quyen` bị tắt ở TD-07 ngày 12/01/2027.
-- Framework phải bắt được: thay đổi không có phê duyệt, kiểm thử hồi quy không đạt và quyền tắt khẩn cấp.
-- Hành động đúng: một chỉ huy, khoanh vùng trước, giữ log, báo DPO/Pháp chế ngay.
+- Điều mở ra: TD-07 (12/01 09:10) tắt `truy_xuat_theo_quyen`, không người duyệt, không chạy lại kiểm thử; lượt lộ đầu sau 5 giờ 22 phút.
+- Lẽ ra bắt được: cổng thay đổi chặn TD-07 trước khi triển khai; KPI "0 lượt lộ/tháng" rà hằng ngày. **Cổng chưa có, hạn 21/01/2027.**
+- Đã làm: chuyển `AN_TOAN`, thử lại 0/12 câu còn lộ; báo cơ quan và khách trước 17/01 09:00.
 
 ## Slide 2 · 1:00–2:00 · Hiện trạng và rủi ro
 
