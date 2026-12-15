@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm**: NhomTen
+- **Lớp**: L3 · Track 5
 - **Nhóm đọc chéo gói bảo đảm của chúng tôi**
 
 ## Thành viên
@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | Kiệt | | | Setup, Chu trình 3 & KPI, Lab 13 Bước 2 (khoanh vùng & log), Công nghệ bảo đảm A & B, kiểm tra `labkit` |
 | 2 | Nam | | | Gom Capstone, Sổ tay sự cố & Charter, Chu trình 1, Lab 13 Bước 1–3–4, Slide 1 sự cố, Công nghệ bảo đảm E |
-| 3 | Đạt | | | Lộ trình 12 tháng, Soát 3 chỗ không khớp & Slide bảo vệ v1, Chu trình 2, Lab 13 Bước 5, Công nghệ bảo đảm C & D |
+| 3 | duhocsinh4to10 | Nguyễn Tiến Đạt | 2A202603922 | Lộ trình 12 tháng, Soát 3 chỗ không khớp & Slide bảo vệ v1, Chu trình 2, Lab 13 Bước 5, Công nghệ bảo đảm C & D |
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -67,5 +67,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Đạt
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: hoàn thiện lộ trình 12 tháng, hồ sơ và kịch bản bảo vệ, Chu trình 2, nguyên nhân gốc Lab 13, bộ câu tấn công và niêm phong nhật ký.
+- Điều học được: một sự cố không chỉ là lỗi mô hình; phải chứng minh được quyền quyết định, phê duyệt thay đổi, bằng chứng nhật ký và điều kiện mở lại.
