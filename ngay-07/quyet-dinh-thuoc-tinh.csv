@@ -1,0 +1,16 @@
+cot,quyet_dinh,ly_do
+ma_ho_so,KHOA,Định danh để truy vết và xóa theo yêu cầu của chủ thể; không đưa vào mô hình
+nguon,KHOA,Chỉ để truy vết nguồn (còn mỗi S1B_APP); không có giá trị dự đoán
+nam,KHOA,Chỉ để truy vết phiên bản và kiểm tra trôi dạt theo năm; không đưa vào mô hình
+ho_ten,BO,Nhận diện được người; ten_dem tách từ họ tên đoán được giới tính (V = 1.00) nên không được làm đặc trưng
+tuoi,KIEM_DINH,Thuộc tính nhạy cảm (Bộ luật Lao động 2019 khoản 8 Điều 3); nhóm 50+ chỉ 4% và duyệt 42%; giữ riêng để đo công bằng theo tuổi
+gioi_tinh,KIEM_DINH,Nữ chỉ 12% hồ sơ; bỏ khỏi mô hình nhưng giữ để đo tỷ số duyệt Nam/Nữ ở Ngày 10 vì ten_dem và nam_kinh_nghiem trống vẫn mang thông tin giới
+khu_vuc,KIEM_DINH,Tỉnh lân cận chỉ được duyệt 38% so với 57% dù điểm test tương đương (73.0 so với 73.6) nên nhãn có dấu hiệu lệch theo nơi ở; không làm đặc trưng và giữ để đo
+thiet_bi,BO,Biến đại diện của tuổi (V = 0.33 với nhóm tuổi) và của thu nhập; không liên quan năng lực lái xe
+loai_xe,DAC_TRUNG,Liên quan trực tiếp công việc (xe máy hay ô tô) và V với giới tính 0.08 và với tuổi 0.07 là thấp
+nam_kinh_nghiem,DAC_TRUNG,Liên quan năng lực lái xe; nhưng cột trống là biến đại diện giới (V = 0.30; trống 25% ở nữ so với 3% ở nam) nên chỉ dùng giá trị khai báo; hồ sơ trống phải xử lý không thiên lệch (không suy ra từ việc để trống) và kiểm lại ở Ngày 10
+so_vi_pham,DAC_TRUNG,Liên quan trực tiếp an toàn lái xe; không có tương quan nhóm nhạy cảm đáng kể
+diem_bai_test,DAC_TRUNG,Thước đo năng lực khách quan duy nhất; tương quan với nhãn +0.40 ở nguồn giữ lại
+hon_nhan,BO,Thuộc tính nhạy cảm không liên quan tới năng lực lái xe (Bộ luật Lao động 2019 khoản 8 Điều 3)
+ket_qua,NHAN,Nhãn duyệt hoặc từ chối do nhân viên tuyển dụng CaseCo gán; đúng một cột nhãn
+phan_doi_huan_luyen,BO,Chỉ dùng để lọc 23 hồ sơ đã phản đối; sau khi lọc cột này không còn giá trị trong tập huấn luyện

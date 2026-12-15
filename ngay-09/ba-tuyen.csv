@@ -1,0 +1,8 @@
+ma,vai,tuyen,bao_cao_cho,ly_do
+V1,Nhóm Khoa học dữ liệu,TUYEN_1,CTO,"Xây và huấn luyện DriverFast, SafeScore nên là tuyến 1 kỹ thuật cùng chủ hệ thống; không tự kiểm định hay phê duyệt mô hình mình làm"
+V2,Giám đốc Vận hành tài xế,TUYEN_1,COO,Chủ hệ thống SafeScore: dùng điểm để thưởng và kỷ luật tài xế nên sở hữu rủi ro của quyết định đó
+V3,Nhóm Kiểm định mô hình,TUYEN_2,CRO,"Kiểm định độc lập và thách thức tuyến 1; báo cáo cho Giám đốc Rủi ro chứ không cho CTO (người quản lý nhóm xây) để giữ độc lập và có quyền đề nghị không phát hành"
+V4,Phòng Rủi ro AI,TUYEN_2,CRO,"Soạn chính sách AI, giữ sổ đăng ký và thách thức đánh giá rủi ro của chủ hệ thống: chuyên môn và giám sát của tuyến 2"
+V5,Cán bộ bảo vệ dữ liệu cá nhân (DPO),TUYEN_2,GC,"Duyệt DPIA, tư vấn quyền của chủ thể dữ liệu: chức năng tuân thủ thuộc tuyến 2, nằm dưới Giám đốc Pháp chế"
+V6,Kiểm toán nội bộ,TUYEN_3,UB_KT,"Đánh giá độc lập cả tuyến 1 và tuyến 2 nên phải báo cáo lên Ủy ban Kiểm toán thuộc HĐQT, không báo cáo cho ban điều hành mình kiểm toán"
+V7,Ủy ban Kiểm toán thuộc HĐQT,QUAN_TRI,HDQT,Thuộc cơ quan quản trị: nhận báo cáo kiểm toán và giám sát cuối cùng việc quản trị rủi ro thay mặt HĐQT

@@ -1,0 +1,11 @@
+ma,kiem_soat,giai_doan,ly_do
+K1,Catalog và lineage cột của tập dữ liệu,DU_LIEU;XAY_DUNG,"Lineage cho biết hồ sơ đến từ nguồn nào khi gom dữ liệu, và mô hình phiên bản nào học từ bản dữ liệu nào"
+K2,Quy tắc chất lượng có ngưỡng và owner cho trường quan trọng,DU_LIEU,"Chất lượng và độ đầy đủ của nhãn và các cột (ví dụ nam_kinh_nghiem trống 25% ở nữ) quyết định mô hình học gì"
+K3,"Phân loại trường (lớp, cơ bản hay nhạy cảm)",DU_LIEU;XAY_DUNG,"Biết cột nào nhạy cảm để quyết định cột nào được làm đặc trưng khi chọn đặc trưng"
+K4,Ma trận truy cập: ai được đọc dữ liệu ở dạng nào,DU_LIEU,"Giới hạn ai được xem hồ sơ có họ tên và thuộc tính nhạy cảm khi chuẩn bị tập huấn luyện"
+K5,Lịch lưu giữ và tiêu hủy có bằng chứng,DU_LIEU;THU_HOI,"Quy định giữ hồ sơ bao lâu khi gom dữ liệu, và xóa dữ liệu cùng bản sao huấn luyện khi ngừng dùng"
+K6,Cơ sở pháp lý và sự đồng ý theo từng mục đích,DINH_HINH;DU_LIEU,"Mục đích huấn luyện mô hình phải có cơ sở pháp lý riêng từ lúc định hình bài toán; đồng ý cho tuyển dụng không đủ cho huấn luyện"
+K7,"DPIA: rủi ro cho người, biện pháp, rủi ro còn lại",DINH_HINH,"Đánh giá tác động lên ứng viên phải làm trước khi quyết định dùng AI hay không"
+K8,"Quy trình yêu cầu của chủ thể: xóa, phản đối, rút đồng ý",DU_LIEU;THU_HOI,"Phản đối huấn luyện phải được loại khỏi tập (23 hồ sơ ở S1B_APP) và xóa khỏi mô hình khi bị rút"
+M1,"Kiểm định công bằng trước phát hành: tỷ số tỷ lệ duyệt theo giới, tuổi, khu vực ≥ 0,8 trên tập kiểm định riêng",KIEM_DINH,"Ngày 3–6 không có kiểm soát nào đo hành vi của mô hình; cần đo công bằng và độ chính xác trước khi cho chạy"
+M2,"Giám sát khi chạy: theo dõi tỷ lệ duyệt theo nhóm hằng tuần, nhận khiếu nại và cho người xem lại, đảo quyết định",TRIEN_KHAI;GIAM_SAT,"Mô hình có thể trôi dạt sau triển khai; ứng viên cần kênh khiếu nại và người có quyền đảo quyết định"

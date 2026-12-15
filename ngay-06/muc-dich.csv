@@ -1,0 +1,6 @@
+ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
+P1,Chống cho mượn tài khoản tài xế,THOA_THUAN,anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025, Điều 19.1 (thỏa thuận); Điều 3 (tối thiểu)","Không dựa vào đồng ý vì tài xế không thể từ chối mà vẫn nhận chuyến; chỉ quét khi đăng ký, đổi thiết bị hoặc có dấu hiệu bất thường"
+P2,Đánh giá an toàn lái xe (SafeScore),THOA_THUAN,toc_do;gia_toc;diem_an_toan,"Luật 91/2025, Điều 19.1 (thỏa thuận); Điều 3 (tối thiểu)","Chỉ ghi khi đang chở khách; GPS chi tiết không cần cho điểm"
+P3,Đặt mức ưu tiên xếp chuyến theo điểm an toàn,KHONG_CO,diem_an_toan;muc_uu_tien,"Luật 91/2025, Điều 3 (đúng mục đích)","Không có trong thỏa thuận ban đầu; chưa làm cho tới khi sửa hợp đồng có thông báo trước và có đường khiếu nại"
+P4,Xét thưởng và kỷ luật tài xế bằng điểm an toàn,KHONG_CO,diem_an_toan,"Luật 91/2025, Điều 3 (đúng mục đích)","Chỉ nhắc một câu trong đặc tả; cần quy chế được thông báo, không kỷ luật tự động"
+P5,Bảo vệ an toàn hành khách khi có sự cố hoặc khiếu nại,BAO_VE_TINH_MANG,toa_do_gps,"Luật 91/2025, Điều 19.1 điểm bảo vệ tính mạng, sức khỏe","Chỉ truy cập vị trí của chuyến liên quan, có ghi log"
